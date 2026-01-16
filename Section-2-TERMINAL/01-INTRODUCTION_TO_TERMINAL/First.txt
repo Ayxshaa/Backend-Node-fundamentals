@@ -1,0 +1,23 @@
+// basic commands for the terminal 
+
+1.-> echo command : The echo command is used to display text or variables to the 
+terminal (standard output).
+
+BASIC SYNTAX : echo [OPTION] [STRING]
+
+variable : name="ayesha"
+           echo $name
+
+sum : num=2
+      num2=3
+      echo $((num+num2))
+
+now if u want to write a whole code and want the ans in one go thn create test.sh 
+-> to run the file = ./test.sh
+
+2.->pwd(print working directory) the directory u are working in
+
+3.->whoami -> current user name 
+
+4.-> cd : change directory  : cd folder_name if u want to go to current child folder_name
+                              cd ../ if u want to go to current child parent folder
