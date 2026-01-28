@@ -21,3 +21,7 @@ now if u want to write a whole code and want the ans in one go thn create test.s
 
 4.-> cd : change directory  : cd folder_name if u want to go to current child folder_name
                               cd ../ if u want to go to current child parent folder
+            
+5.-> ls : it lists all the directory
+   -> ls -al : all file
+   -> ls -la : (more to cover in os)
